@@ -9,7 +9,7 @@
 
 import Foundation
 import Testing
-@testable import Mac_IBM_Data_Shift
+@testable import Data_Shift
 
 /// Covers the rules that keep dataless placeholders and regenerable caches out of a transfer.
 struct TransferSkipTests {

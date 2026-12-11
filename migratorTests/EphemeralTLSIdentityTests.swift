@@ -9,7 +9,7 @@
 
 import XCTest
 import Security
-@testable import Mac_IBM_Data_Shift
+@testable import Data_Shift
 
 final class EphemeralTLSIdentityTests: XCTestCase {
 
