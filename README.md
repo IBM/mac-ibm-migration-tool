@@ -10,7 +10,7 @@
 
 **IBM Data Shift** is a native macOS application designed to streamline the migration of user data from an old Mac to a new Mac. Built with SwiftUI, it provides an intuitive, guided experience for transferring files, applications, preferences, and settings over a direct peer-to-peer network connection.
 
-<img alt="IBM Data Shift" src="images/readme_img.png" width="100%">
+<img alt="IBM Data Shift" src="docs/assets/images/readme_img.png" width="100%">
 
 ## Awards
 
