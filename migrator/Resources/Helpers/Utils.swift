@@ -123,7 +123,7 @@ extension Utils {
 
         /// Location of the Launch Agent plist in the current user's `~/Library/LaunchAgents`.
         private static var launchAgentURL: URL {
-            FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library/LaunchAgents/com.ibm.cio.be.migrator.plist")
+            FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent("Library/LaunchAgents/\(Bundle.main.bundleIdentifier ?? "datashift").plist")
         }
 
         /// Install a Launch Agent on the device to restart the app once the planned reboot happen.
@@ -733,32 +733,32 @@ extension Utils {
         /// will still shadow the registered value.
         static func registerManagedDefaults() {
             UserDefaults.standard.register(defaults: [
-                "skipMDMCheck":                 false,
-                "skipAppleIDCheck":             false,
-                "skipJamfRecon":                false,
-                "jamfReconMethod":              "selfServicePolicy",
-                "duplicateFilesHandlingPolicy": "move",
+                "skipMDMCheck":                 AppContext.fallbackShouldSkipMDMCheck,
+                "skipAppleIDCheck":             AppContext.fallbackShouldSkipAppleIDCheck,
+                "skipJamfRecon":                AppContext.fallbackShouldSkipJamfRecon,
+                "jamfReconMethod":              AppContext.fallbackJamfReconMethod.rawValue,
+                "duplicateFilesHandlingPolicy": AppContext.fallbackDuplicateFilesHandlingPolicy.rawValue,
                 "excludedPathsList":            [String](),
                 "allowedPathsList":             [String](),
                 "excludedFileExtensions":       [String](),
                 "excludedFilePrefixes":         [String](),
                 "mdmEnvironments":              [[String: Any]](),
-                "orgName":                      "Mac@IBM",
-                "networkServiceIdentifier":     "_migrator",
-                "enrollmentRedirectionLink":    "https://www.google.com",
-                "privacyPolicyURL":             "https://www.google.com",
-                "termsConditionsURL":           "T&C.pdf",
-                "thirdPartyNotices":            "TPNotices.pdf",
-                "shouldRequireTAndCAcceptance": false,
-                "skipMigrationSummary":         false,
-                "showWelcomePageInfo":          false,
-                "generateReport":              false,
-                "checkAppsArchitecture":        true,
-                "customFontFamily":             "IBMPlexSans",
-                "migrateAppSupportFiles":       true,
-                "migratePreferences":           true,
+                "orgName":                      AppContext.fallbackOrgName,
+                "networkServiceIdentifier":     AppContext.fallbackNetworkServiceIdentifier,
+                "enrollmentRedirectionLink":    AppContext.fallbackEnrollmentRedirectionLink,
+                "privacyPolicyURL":             AppContext.fallbackPrivacyPolicyURL,
+                "termsConditionsURL":           AppContext.fallbackTermsConditionsURL,
+                "thirdPartyNotices":            AppContext.fallbackThirdPartyNoticesURL,
+                "shouldRequireTAndCAcceptance": AppContext.fallbackShouldRequireTAndCAcceptance,
+                "skipMigrationSummary":         AppContext.fallbackShouldSkipMigrationSummary,
+                "showWelcomePageInfo":          AppContext.fallbackShouldShowWelcomePageInfo,
+                "generateReport":               AppContext.fallbackShouldGenerateReport,
+                "checkAppsArchitecture":        AppContext.fallbackShouldValidateAppsArchitecture,
+                "customFontFamily":             AppContext.fallbackCustomFontFamily,
+                "migrateAppSupportFiles":       AppContext.fallbackShouldMigrateAppSupportFiles,
+                "migratePreferences":           AppContext.fallbackShouldMigratePreferences,
                 "migrationPresets":             [[String: Any]](),
-                "excludeApplicationsFolder":    false
+                "excludeApplicationsFolder":    AppContext.fallbackShouldExcludeApplicationsFolder
             ])
         }
         
