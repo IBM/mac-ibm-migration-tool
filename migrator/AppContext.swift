@@ -26,11 +26,11 @@ struct AppContext {
     
     /// The name used to refer the organization that manage the device.
     /// Managed setting available using `orgName` defaults key.
-    private static let fallbackOrgName: String = "<Organization Name>"
+    static let fallbackOrgName: String = "<Organization Name>"
     
     /// Path the Jamf Self Service .app
     /// Managed setting available using `storePath` defaults key.
-    private static let fallbackStorePath: String = "<Store Path>"
+    static let fallbackStorePath: String = "<Store Path>"
     
     /// A list of managed environments to be tracked on the user's device.
     /// Each `ManagedEnvironment` includes:
@@ -43,84 +43,84 @@ struct AppContext {
     
     /// The service identifier used to discover and connect to network services via Bonjour (DNS-SD).
     /// Managed setting available using `networkServiceIdentifier` defaults key.
-    private static let fallbackNetworkServiceIdentifier: String = "<Service Identifier>"
+    static let fallbackNetworkServiceIdentifier: String = "<Service Identifier>"
 
     /// A URL to redirect users to setup instructions if the app detects the device is not managed by MDM.
     /// Managed setting available using `enrollmentRedirectionLink` defaults key.
-    private static let fallbackEnrollmentRedirectionLink: String = "<Enrollment Redirection Link>"
+    static let fallbackEnrollmentRedirectionLink: String = "<Enrollment Redirection Link>"
 
     /// Path to the folder that will contains duplicate files in case duplicateFilesHandlingPolicy is set to `move`.
     /// Managed setting available using `backupPath` defaults key.
-    private static let fallbackBackupPath: String = "<Backup Path>"
+    static let fallbackBackupPath: String = "<Backup Path>"
     
     /// Flag that defines whether or not to check the device's management state and if it's enrolled in a recognised environment.
     /// Managed setting available using `skipMDMCheck` defaults key.
-    private static let fallbackShouldSkipMDMCheck: Bool = false
+    static let fallbackShouldSkipMDMCheck: Bool = false
     
     /// Flag that determines whether or not to display the post-migration phase for Apple ID login verification.
     /// Managed setting available using `skipAppleIDCheck` defaults key.
-    private static let fallbackShouldSkipAppleIDCheck: Bool = false
+    static let fallbackShouldSkipAppleIDCheck: Bool = false
     
     /// Flag that specifies whether or not to perform an inventory update to Jamf Pro.
     /// Managed setting available using `skipJamfRecon` defaults key.
-    private static let fallbackShouldSkipJamfRecon: Bool = false
+    static let fallbackShouldSkipJamfRecon: Bool = false
     
     /// Specifies what method to use to run the Jamf inventory update.
     /// Managed setting available using `jamfReconMethod` defaults key.
-    private static let fallbackJamfReconMethod: JamfReconMethod = .selfServicePolicy
+    static let fallbackJamfReconMethod: JamfReconMethod = .selfServicePolicy
     
     /// Path to the folder that will contains duplicate files in case duplicateFilesHandlingPolicy is set to `move`.
     /// Managed setting available using `duplicateFilesHandlingPolicy` defaults key.
-    private static let fallbackDuplicateFilesHandlingPolicy: DuplicateFilesHandlingPolicy = .move
+    static let fallbackDuplicateFilesHandlingPolicy: DuplicateFilesHandlingPolicy = .move
     
     /// The URL string pointing to the app's privacy policy.
     /// - If the string is a valid remote URL (e.g., starts with "http://" or "https://"), it will be used to open the policy in a web browser.
     /// - If the string is a relative file path (e.g., "PrivacyPolicy.pdf"), it will be resolved to a local resource within the app bundle's "Contents/Resources" directory.
-    private static let fallbackPrivacyPolicyURL: String = ""
+    static let fallbackPrivacyPolicyURL: String = ""
     
     /// The URL string pointing to the app's terms and conditions.
     /// - If the string is a valid remote URL (e.g., starts with "http://" or "https://"), it will be used to open the t&c in a web browser.
     /// - If the string is a relative file path (e.g., "T&C.pdf"), it will be resolved to a local resource within the app bundle's "Contents/Resources" directory.
-    private static let fallbackTermsConditionsURL: String = ""
+    static let fallbackTermsConditionsURL: String = ""
     
     /// The URL string pointing to the app's third party notices.
     /// - If the string is a valid remote URL (e.g., starts with "http://" or "https://"), it will be used to open the notices in a web browser.
     /// - If the string is a relative file path (e.g., "TPNotices.pdf"), it will be resolved to a local resource within the app bundle's "Contents/Resources" directory.
-    private static let fallbackThirdPartyNoticesURL: String = ""
+    static let fallbackThirdPartyNoticesURL: String = ""
     
     /// Flag that defines whether the app should require user acceptance of the Terms and Conditions.
     /// Managed setting available using `shouldRequireTAndCAcceptance` defaults key.
-    private static let fallbackShouldRequireTAndCAcceptance: Bool = false
+    static let fallbackShouldRequireTAndCAcceptance: Bool = false
     
     /// Flag that specifies whether the app should show the Migration Summary view.
     /// Managed setting available using `skipMigrationSummary` defaults key.
-    private static let fallbackShouldSkipMigrationSummary: Bool = false
+    static let fallbackShouldSkipMigrationSummary: Bool = false
     
     /// Flag that specifies whether the app should show the version/copyright/privacy information on the Welcome page.
     /// Managed setting available using `showWelcomePageInfo` defaults key.
-    private static let fallbackShouldShowWelcomePageInfo: Bool = false
+    static let fallbackShouldShowWelcomePageInfo: Bool = false
     
     /// Flag that specifies whether the app should generate the migration report on the user desktop.
     /// Managed setting available using `generateReportKey` defaults key.
-    private static let fallbackShouldGenerateReport: Bool = false
+    static let fallbackShouldGenerateReport: Bool = false
     
     /// Flag that specifies whether the app should check for incompatible app architectures during migration setup.
     /// When enabled, the app will warn users about Intel-only apps on Apple Silicon destinations and vice versa.
     /// Managed setting available using `validateAppsArchitecture` defaults key.
-    private static let fallbackShouldValidateAppsArchitecture: Bool = true
+    static let fallbackShouldValidateAppsArchitecture: Bool = true
     
     /// The custom font family name to use throughout the app.
     /// If not set or empty, the app will use system fonts.
     /// Managed setting available using `customFontFamily` defaults key.
-    private static let fallbackCustomFontFamily: String = ""
+    static let fallbackCustomFontFamily: String = ""
     
     /// Flag that specifies whether the app should discover, size, display, and migrate app support files.
     /// Managed setting available using `migrateAppSupportFiles` defaults key.
-    private static let fallbackShouldMigrateAppSupportFiles: Bool = true
+    static let fallbackShouldMigrateAppSupportFiles: Bool = true
 
     /// Flag that specifies whether the app should discover, size, display, and migrate macOS preferences.
     /// Managed setting available using `migratePreferences` defaults key.
-    private static let fallbackShouldMigratePreferences: Bool = true
+    static let fallbackShouldMigratePreferences: Bool = true
 
     /// The list of "standard" migration presets shown on the Migration Setup picker when no
     /// admin-defined presets are available.
@@ -130,7 +130,7 @@ struct AppContext {
     /// Flag that specifies whether the Applications folder should be excluded entirely from
     /// migration, even when a preset or the advanced option includes it.
     /// Managed setting available using `excludeApplicationsFolder` defaults key.
-    private static let fallbackShouldExcludeApplicationsFolder: Bool = false
+    static let fallbackShouldExcludeApplicationsFolder: Bool = false
 
     // MARK: - Default File Scan Variables
     
