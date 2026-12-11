@@ -19,24 +19,26 @@ Launch the app on both devices, then choose the role of each:
 
 ## Device pairing
 
-- On the new device, the app displays a unique pairing code.
+- On the new device, the app will start waiting for an incoming connection request.
 - On the old device, the app lists the available Macs. A device only appears if the app is running and set as the "new" device on that Mac.
 
-<img src="{{ '/assets/images/Destination/3.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/3.png' | relative_url }}" width="49%">
+<img src="{{ '/assets/images/Destination/2.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/2.png' | relative_url }}" width="49%">
 
-The list shows an icon for the connection method, either Wi-Fi or Thunderbolt cable. For the fastest and most reliable transfer use a Thunderbolt cable, especially in congested Wi-Fi environments such as offices or public spaces.
+The list shows an icon for the connection method, either Wi-Fi or Cable. For the fastest and most reliable transfer use a Thunderbolt cable, especially in congested Wi-Fi environments such as offices or public spaces.
 
-<div class="note">Not all USB-C to USB-C cables are Thunderbolt cables. For example, the charging cable of a MacBook is not.</div>
+<div class="note">Not all USB-C to USB-C cables are Thunderbol/Data cables. For example, the standard charging cable of a MacBook is not.</div>
 
 ## Device connection
 
-Select the new device from the list on the old Mac. Then enter the pairing code displayed on the new device. Once paired, the migration can proceed.
+Select the new device from the list on the old Mac. Accept the connection request on the new Mac. Then enter the pairing code displayed on the new device. Once paired, the migration can proceed.
 
 **Pairing request approval** {% include tag.html v="2.0.0" %}: the new Mac now asks the user to explicitly **accept or decline** each incoming pairing request. The verification code can only be used after the request is accepted, so check that the hostname shown matches your old Mac.
 
 **Wrong codes** {% include tag.html v="2.0.0" %}: after 5 wrong code attempts the new Mac locks pairing. Generate a new code on the new Mac to continue.
 
-<img src="{{ '/assets/images/Source/4.png' | relative_url }}" width="70%">
+<img src="{{ '/assets/images/Destination/3.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/3.png' | relative_url }}" width="49%">
+
+<img src="{{ '/assets/images/Destination/4.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/4.png' | relative_url }}" width="49%">
 
 ## Migration options
 
@@ -44,11 +46,11 @@ Once the devices are paired, choose what to transfer from the old Mac:
 
 1. **Lite migration**: only the contents of the Desktop and Documents folders.
 2. **Complete migration**: all user data, applications and preferences.
-3. **Advanced mode**: manually select specific folders and applications. In this mode, user preferences and "Application Support" data for the selected apps are not migrated.
+3. **Advanced mode**: manually select specific folders, applications, and preferences.
 
-<img src="{{ '/assets/images/Source/5.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/14.png' | relative_url }}" width="49%">
+<img src="{{ '/assets/images/Source/5.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/6.png' | relative_url }}" width="49%">
 
-<img src="{{ '/assets/images/Source/6.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/7.png' | relative_url }}" width="49%">
+<img src="{{ '/assets/images/Source/7.png' | relative_url }}" width="32%"> <img src="{{ '/assets/images/Source/8.png' | relative_url }}" width="32%"> <img src="{{ '/assets/images/Source/9.png' | relative_url }}" width="32%">
 
 Administrators can replace Lite and Complete with their own named presets {% include tag.html v="2.0.0" %}. The picker then shows those presets instead.
 
@@ -80,7 +82,7 @@ During setup, IBM Data Shift analyzes the applications in scope to determine the
 
 This page summarizes what is going to be migrated and what is not. It also shows a message related to the chosen duplicate file handling policy.
 
-<img src="{{ '/assets/images/Source/9.png' | relative_url }}" width="70%">
+<img src="{{ '/assets/images/Source/10.png' | relative_url }}" width="70%">
 
 Proceed by clicking **Start Migration**.
 
@@ -91,7 +93,7 @@ Proceed by clicking **Start Migration**.
 
 The app shows the estimated time remaining and the progress percentage. The completion percentages on the two devices may differ because of network conditions, which is normal.
 
-<img src="{{ '/assets/images/Source/10.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/11.png' | relative_url }}" width="49%">
+<img src="{{ '/assets/images/Source/11.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/12.png' | relative_url }}" width="49%">
 
 ## Pausing and resuming {% include tag.html v="2.0.0" %}
 
@@ -103,7 +105,7 @@ Files that exist only as cloud placeholders (for example iCloud Drive items remo
 
 Once the data migration is complete, the app on the old Mac can be closed, and the devices can be disconnected if a Thunderbolt cable was used.
 
-<img src="{{ '/assets/images/Destination/6.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/13.png' | relative_url }}" width="49%">
+<img src="{{ '/assets/images/Destination/6.png' | relative_url }}" width="49%"> <img src="{{ '/assets/images/Source/14.png' | relative_url }}" width="49%">
 
 On the new device a few additional steps follow:
 
