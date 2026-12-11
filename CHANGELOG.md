@@ -28,6 +28,7 @@ All notable changes to this project will be documented in this file.
 * **Pause & Resume**: The source Mac can now pause a running migration, finishing the in-flight data first so the devices can be disconnected (e.g. to move or sleep them). The destination keeps its state and automatically accepts the source's reconnection when the migration is resumed, continuing from the same point. A resume that cannot reach the destination within 60 seconds returns to the paused screen so it can be retried.
 * Items that exist only as placeholders (dataless files and folders, e.g. iCloud Drive items removed by "Optimize Mac Storage") are no longer read during a migration, so they are not downloaded from the cloud on the source Mac; they are skipped and logged.
 * Cache and temporary folders that apps regenerate on their own (`Library/Caches` in the user library, Containers and Group Containers, and a container's `Data/tmp`) are no longer migrated, reducing transfer size and time. This also applies to app support files.
+* Added a new UI panel for the migration summary page that shows users the list of excluded files, paths, and extensions.
 
 **Bug Fixes**
 * Fixed the exclusion rules (excluded file extensions and name prefixes, such as a nested `node_modules`, `.DS_Store` or VM disk images) only being applied to the first levels of a selected folder: they are now applied at every depth, and sizes and file counts match what is actually transferred. As a result, matching items deeper inside a selected folder are no longer migrated. Application bundles (`.app`) are always copied whole, so an app's own `node_modules` or cache folders are never removed.
@@ -39,6 +40,7 @@ All notable changes to this project will be documented in this file.
 ### User Interface
 **Enhancements**
 * Adopted the Liquid Glass effect conditionally on supported macOS versions, falling back to the previous appearance elsewhere.
+* Added a button that lets users open WebKit resources (e.g., Privacy Policy, Terms & Conditions) in their default browser.
 
 ### Preferences Migration
 **Enhancements**
@@ -46,6 +48,9 @@ All notable changes to this project will be documented in this file.
 * Each preference group shows a human-readable description of exactly which settings it carries, plus the number of discovered keys and estimated payload size.
 * Preference values are read and written through `CFPreferences` instead of copying `.plist` files directly, so migrated values reflect `cfprefsd`'s live cache, and existing values on the destination are backed up before being overwritten.
 * Preferences migration can be toggled independently via the new `migratePreferences` managed setting.
+
+**Bug Fixes**
+* Fixed an issue that could cause the keyboard layouts to be migrated in the wrong order.
 
 ### Migration Setup
 **Enhancements**

@@ -15,7 +15,7 @@ import WebKit
 /// The view shows a header with the specified title and a close button. The main content area displays the remote resource in a web view,
 /// with a loading indicator shown while the content is loading. If loading fails, an error message with a retry button is displayed.
 struct ResourceView: View {
-
+    
     // MARK: - Environment Variables
     
     /// Controls whether this view is currently presented, and provides an interface for dismissing it.
@@ -62,6 +62,10 @@ struct ResourceView: View {
                     .customFont(.headline)
                     .padding(.leading)
                 Spacer()
+                Button("remote.resource.view.button.openInBrowser.label") {
+                    NSWorkspace.shared.open(resource)
+                }
+                .padding(.trailing, requireUserAcceptance ? nil : 0)
                 if !requireUserAcceptance {
                     Button("remote.resource.view.button.close.label") {
                         presentationMode.wrappedValue.dismiss()

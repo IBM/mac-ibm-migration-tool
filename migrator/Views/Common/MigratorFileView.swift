@@ -62,14 +62,10 @@ struct MigratorFileView: View {
                     .resizable()
                     .frame(width: 20, height: 20)
                 if file.isPartiallyMigrated && file.type == .directory && showPartialItemInfo {
-                    Image(systemName: "exclamationmark.triangle.fill")
-                        .resizable()
-                        .frame(width: 8, height: 8)
-                        .foregroundColor(.orange)
-                        .offset(x: 7, y: 7)
+                    PartialMigrationBadgeView()
+                        .offset(x: 8, y: 6)
                 }
             }
-            .help(file.isPartiallyMigrated && file.type == .directory && showPartialItemInfo ? "migration.partially.migrated.folder.tooltip": "")
             if file.type == .directory && !file.childFiles.isEmpty && allowDirectoryOverview {
                 Button(action: {
                     showContent.toggle()
@@ -81,9 +77,9 @@ struct MigratorFileView: View {
                     VStack {
                         HStack {
                             Toggle(isOn: $showHiddenFiles, label: { })
-                            .controlSize(.mini)
-                            .toggleStyle(.switch)
-                            .accessibilityLabel(String(format: "migration.setup.directory.content.hidden.label".localized, showHiddenFiles ? "migration.setup.directory.content.hidden.label.hide".localized : "migration.setup.directory.content.hidden.label.show".localized))
+                                .controlSize(.mini)
+                                .toggleStyle(.switch)
+                                .accessibilityLabel(String(format: "migration.setup.directory.content.hidden.label".localized, showHiddenFiles ? "migration.setup.directory.content.hidden.label.hide".localized : "migration.setup.directory.content.hidden.label.show".localized))
                             Text(String(format: "migration.setup.directory.content.hidden.label".localized, showHiddenFiles ? "migration.setup.directory.content.hidden.label.hide".localized : "migration.setup.directory.content.hidden.label.show".localized))
                                 .customFont(.body)
                                 .lineLimit(1)
