@@ -8,7 +8,7 @@
 //
 
 import XCTest
-@testable import Mac_IBM_Data_Shift
+@testable import Data_Shift
 
 final class PreferenceCatalogTests: XCTestCase {
 

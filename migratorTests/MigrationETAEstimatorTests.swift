@@ -9,7 +9,7 @@
 
 import Foundation
 import Testing
-@testable import Mac_IBM_Data_Shift
+@testable import Data_Shift
 
 struct MigrationETAEstimatorTests {
 

@@ -1116,6 +1116,94 @@
         }
       }
     },
+    "exclusion.rules.sheet.allowed.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Always included paths"
+          }
+        }
+      }
+    },
+    "exclusion.rules.sheet.always.skipped.footnote" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cloud-synced folders, cache and temporary folders, and items that can't be copied (such as placeholders, sockets and pipes) are always skipped."
+          }
+        }
+      }
+    },
+    "exclusion.rules.sheet.description" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Items matching the rules below are not migrated, even when they are inside a folder that is migrated."
+          }
+        }
+      }
+    },
+    "exclusion.rules.sheet.empty.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None"
+          }
+        }
+      }
+    },
+    "exclusion.rules.sheet.extensions.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluded file extensions"
+          }
+        }
+      }
+    },
+    "exclusion.rules.sheet.names.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluded file names"
+          }
+        }
+      }
+    },
+    "exclusion.rules.sheet.paths.section" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluded paths"
+          }
+        }
+      }
+    },
+    "exclusion.rules.sheet.title" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Excluded Items"
+          }
+        }
+      }
+    },
     "final.page.body.component.appleid.title.label" : {
       "localizations" : {
         "en" : {
@@ -1745,6 +1833,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "The folder is partially migrated and partially excluded."
+          }
+        }
+      }
+    },
+    "migration.partially.migrated.popover.button" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View excluded items…"
+          }
+        }
+      }
+    },
+    "migration.partially.migrated.popover.message" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Some of the files or folders inside it match an exclusion rule (excluded path, file extension or file name) and will be left out of the migration."
           }
         }
       }
@@ -3205,6 +3315,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Close"
+          }
+        }
+      }
+    },
+    "remote.resource.view.button.openInBrowser.label" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open in Browser"
           }
         }
       }

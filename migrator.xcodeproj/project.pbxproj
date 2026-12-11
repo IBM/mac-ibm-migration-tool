@@ -93,6 +93,8 @@
 		53A1DCB72C6E86950086AD07 /* AppleIDView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53A1DCB62C6E86950086AD07 /* AppleIDView.swift */; };
 		53A2AA4F2CE34CCF00FEAD75 /* DictionaryDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53A2AA4E2CE34CCD00FEAD75 /* DictionaryDecoder.swift */; };
 		53A4206F30909EE400D5F5B8 /* ExcludeApplicationsFolderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53A4206E30909EE400D5F5B8 /* ExcludeApplicationsFolderTests.swift */; };
+		53AE319030CC166000969F7C /* ExclusionRulesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53AE318F30CC165000969F7C /* ExclusionRulesSheet.swift */; };
+		53AE319230CC16B400969F7C /* PartialMigrationBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53AE319130CC16A900969F7C /* PartialMigrationBadgeView.swift */; };
 		53B1930E2C88A7A600DEFE24 /* JamfReconManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53B1930D2C88A7A600DEFE24 /* JamfReconManager.swift */; };
 		53B193102C88AEA300DEFE24 /* DeviceManagementHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53B1930F2C88AEA300DEFE24 /* DeviceManagementHelper.swift */; };
 		53B193122C88CB1600DEFE24 /* ManagedEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53B193112C88CB1600DEFE24 /* ManagedEnvironment.swift */; };
@@ -241,6 +243,8 @@
 		53A1DCB62C6E86950086AD07 /* AppleIDView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppleIDView.swift; sourceTree = "<group>"; };
 		53A2AA4E2CE34CCD00FEAD75 /* DictionaryDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryDecoder.swift; sourceTree = "<group>"; };
 		53A4206E30909EE400D5F5B8 /* ExcludeApplicationsFolderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExcludeApplicationsFolderTests.swift; sourceTree = "<group>"; };
+		53AE318F30CC165000969F7C /* ExclusionRulesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExclusionRulesSheet.swift; sourceTree = "<group>"; };
+		53AE319130CC16A900969F7C /* PartialMigrationBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartialMigrationBadgeView.swift; sourceTree = "<group>"; };
 		53B1930D2C88A7A600DEFE24 /* JamfReconManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JamfReconManager.swift; sourceTree = "<group>"; };
 		53B1930F2C88AEA300DEFE24 /* DeviceManagementHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceManagementHelper.swift; sourceTree = "<group>"; };
 		53B193112C88CB1600DEFE24 /* ManagedEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManagedEnvironment.swift; sourceTree = "<group>"; };
@@ -572,6 +576,7 @@
 			children = (
 				539B256A2B47FBEE0012B974 /* NoBackgroundScroller.swift */,
 				534A99722EC25E8E00F3E24A /* CardButton.swift */,
+				53AE318F30CC165000969F7C /* ExclusionRulesSheet.swift */,
 				536776C02D5F36EB0055F7A3 /* CustomAlertView.swift */,
 				535A77902BA49A5E00BB8116 /* CodeVerificationFieldView.swift */,
 				53E796642E95412C002B1187 /* ResourceView.swift */,
@@ -582,6 +587,7 @@
 				532F90B52C64FFE5002E270F /* WindowAccessor.swift */,
 				539B256E2B4817AC0012B974 /* DeviceListRow.swift */,
 				5310815A2B7E081500697D46 /* MigratorFileView.swift */,
+				53AE319130CC16A900969F7C /* PartialMigrationBadgeView.swift */,
 				5350A7E62F3211CC00D04A33 /* TwoByTwoGridView.swift */,
 				5310815F2B7E081600697D46 /* ScrollingTextView.swift */,
 				53F77C2E2FBF3FBC004B11BC /* AppSupportFilesView.swift */,
@@ -799,6 +805,7 @@
 				5350A7DF2F20FD1F00D04A33 /* ArchitectureDetector.swift in Sources */,
 				53DA9A3F309353B000700089 /* ETADisplayStabilizer.swift in Sources */,
 				536D33DC307D0EAF00A34C22 /* MigrationOption+Discovery.swift in Sources */,
+				53AE319030CC166000969F7C /* ExclusionRulesSheet.swift in Sources */,
 				534A99712EBAB0A500F3E24A /* CustomizableIconView.swift in Sources */,
 				53F2DE3E2B6A5B7500588D2D /* Binding-Extension.swift in Sources */,
 				535633622FAE398D00CB4F39 /* FileSizeCache.swift in Sources */,
@@ -812,6 +819,7 @@
 				53E796652E95412C002B1187 /* ResourceView.swift in Sources */,
 				536D33DA307D0D4900A34C22 /* FileScanner.swift in Sources */,
 				53F2DE302B69047B00588D2D /* MigratorFileURL.swift in Sources */,
+				53AE319230CC16B400969F7C /* PartialMigrationBadgeView.swift in Sources */,
 				53180FD92B6BBCF300C84937 /* MigrationController.swift in Sources */,
 				1B4C5BB62B035EBA00D4BD0B /* ServerView.swift in Sources */,
 				1B05074C2B06129100384CD5 /* MainView.swift in Sources */,
@@ -1051,7 +1059,7 @@
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 296;
+				CURRENT_PROJECT_VERSION = 299;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"migrator/Preview Content\"";
 				DEVELOPMENT_TEAM = "";
@@ -1062,7 +1070,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = migrator/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Mac@IBM Data Shift";
+				INFOPLIST_KEY_CFBundleDisplayName = "Data Shift";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "© Copyright IBM Corp. 2023, 2026";
 				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "The app needs access to your local network to discover nearby Macs and enable secure migration of your files, apps, and preferences.";
@@ -1090,7 +1098,7 @@
 				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 296;
+				CURRENT_PROJECT_VERSION = 299;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"migrator/Preview Content\"";
 				DEVELOPMENT_TEAM = "";
@@ -1101,7 +1109,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = migrator/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Mac@IBM Data Shift";
+				INFOPLIST_KEY_CFBundleDisplayName = "Data Shift";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "© Copyright IBM Corp. 2023, 2026";
 				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "The app needs access to your local network to discover nearby Macs and enable secure migration of your files, apps, and preferences.";
@@ -1137,7 +1145,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mac@IBM Data Shift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mac@IBM Data Shift";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Data Shift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Data Shift";
 			};
 			name = Debug;
 		};
@@ -1158,7 +1166,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_STRICT_CONCURRENCY = complete;
 				SWIFT_VERSION = 6.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mac@IBM Data Shift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mac@IBM Data Shift";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Data Shift.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Data Shift";
 			};
 			name = Release;
 		};

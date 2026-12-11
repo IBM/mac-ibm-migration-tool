@@ -270,4 +270,3 @@ struct PreferenceCatalog {
                               domains: [PreferenceDomain(applicationID: "com.apple.Terminal", keyFilter: .all)])
     ]
 }
-
