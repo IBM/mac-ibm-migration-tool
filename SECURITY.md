@@ -5,7 +5,7 @@
 | Version   | Supported          |
 | --------- | ------------------ |
 | 2.0.0     | :white_check_mark: |
-| 1.4.x     | :white_check_mark: |
+| 1.4.x     | :x: |
 | 1.3.0     | :x:                |
 | 1.2.0     | :x:                |
 | 1.1.1     | :x:                |
